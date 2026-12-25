@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khafeez Ullah — Freelancer | Data Entry, Excel, Teaching & English Conversation</title>
+<meta name="description" content="Khafeez Ullah — Data Entry, MS Excel, PDF Conversion, Typing, Website Design, Teaching and Online English Conversation sessions from Pakistan.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+html{scroll-behavior:smooth}body{background:#f4f6fb;color:#222}
+nav{background:#16294d;color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;flex-wrap:wrap;gap:10px}
+nav .logo{font-weight:800;font-size:20px;color:#FFD966}
+nav a{color:#dbe7f5;text-decoration:none;margin-left:18px;font-size:15px}
+nav a:hover{color:#FFD966}
+header{background:linear-gradient(135deg,#1F3864,#2E75B6 70%,#BF8F00);color:#fff;padding:60px 20px}
+.hero{max-width:1050px;margin:0 auto;display:flex;gap:40px;align-items:center;flex-wrap:wrap;justify-content:center}
+.hero img{width:230px;height:260px;object-fit:cover;border-radius:18px;border:5px solid #FFD966;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero-text{max-width:620px}
+.hero h1{font-size:46px;letter-spacing:1px}
+.hero .role{color:#FFD966;font-size:20px;font-weight:700;margin:10px 0}
+.hero p{color:#e6eef8;line-height:1.7}
+.btn{display:inline-block;background:#BF8F00;color:#fff;padding:14px 30px;border-radius:30px;text-decoration:none;font-weight:700;margin:18px 10px 0 0}
+.btn.white{background:#fff;color:#1F3864}
+.stats{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;max-width:1000px;margin:-34px auto 0;padding:0 20px;position:relative}
+.stat{background:#fff;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.12);padding:20px 28px;text-align:center;flex:1;min-width:180px}
+.stat b{font-size:28px;color:#1F3864;display:block}.stat span{color:#666;font-size:14px}
+section{max-width:1050px;margin:0 auto;padding:50px 20px 10px}
+h2{color:#1F3864;font-size:30px;text-align:center;margin-bottom:8px}
+.sub{text-align:center;color:#666;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#fff;border-radius:14px;padding:26px;box-shadow:0 4px 16px rgba(0,0,0,.08);border-top:5px solid #BF8F00;transition:transform .2s}
+.card:hover{transform:translateY(-5px)}
+.card .icon{font-size:38px}.card img{width:100%;height:150px;object-fit:cover;border-radius:10px;margin-bottom:14px}details{margin-top:14px;background:#f4f6fb;border-radius:10px;padding:12px 14px}details summary{cursor:pointer;font-weight:700;color:#1F3864}details p,details li{color:#555;font-size:14px;line-height:1.7}details ul{margin:8px 0 0 18px}.card h3{color:#1F3864;margin:12px 0 10px;font-size:20px}
+.card p{color:#555;line-height:1.65;font-size:15px}
+.card ul{color:#555;font-size:14px;line-height:1.9;margin:10px 0 0 18px}
+.price{color:#BF8F00;font-weight:800;font-size:18px;margin-top:14px}
+.order{display:inline-block;margin-top:12px;background:#1F3864;color:#fff;padding:10px 22px;border-radius:24px;text-decoration:none;font-weight:700;font-size:14px}
+.highlight{background:linear-gradient(135deg,#1F3864,#2E75B6);color:#fff;border-radius:16px;padding:40px 30px;text-align:center}
+.highlight h2{color:#FFD966}.highlight p{line-height:1.85;max-width:780px;margin:0 auto}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:28px}
+.plan{background:#fff;color:#222;border-radius:14px;padding:24px}
+.plan h3{color:#1F3864}.plan .amount{font-size:30px;font-weight:800;color:#BF8F00;margin:10px 0}
+.plan p{color:#555;font-size:14px;line-height:1.7}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.step{background:#fff;border-radius:14px;padding:24px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.step .num{width:52px;height:52px;border-radius:50%;background:#BF8F00;color:#fff;font-size:24px;font-weight:800;line-height:52px;margin:0 auto 14px}
+.step h3{color:#1F3864;margin-bottom:8px}.step p{color:#555;font-size:14px;line-height:1.65}
+.about{background:#fff;border-radius:14px;padding:32px;box-shadow:0 4px 16px rgba(0,0,0,.08);line-height:1.85;color:#444}
+.faq{background:#fff;border-radius:14px;padding:24px 28px;box-shadow:0 4px 16px rgba(0,0,0,.08);margin-bottom:14px}
+.faq h3{color:#1F3864;margin-bottom:8px}.faq p{color:#555;line-height:1.7}
+form{background:#fff;border-radius:14px;padding:32px;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+form label{font-weight:700;color:#1F3864;display:block;margin:16px 0 6px}
+form input,form select,form textarea{width:100%;padding:13px;border:2px solid #d5deeb;border-radius:10px;font-size:15px}
+form button{background:#25D366;color:#fff;border:none;padding:15px 34px;border-radius:30px;font-weight:800;font-size:16px;margin-top:22px;cursor:pointer;width:100%}
+footer{background:#16294d;color:#dbe7f5;text-align:center;padding:34px 20px;line-height:1.9;margin-top:50px}
+footer a{color:#FFD966;text-decoration:none;font-weight:700}
+.wa-float{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;text-align:center;line-height:60px;font-size:28px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:20}
+</style></head><body>
+<nav><div class="logo">KHAFEEZ ULLAH</div><div>
+<a href="#services">Services</a><a href="#english">English Sessions</a><a href="#partner">Conversation Partner</a><a href="#process">How It Works</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header><div class="hero">
+<img src="photo.jpg" alt="Khafeez Ullah">
+<div class="hero-text">
+<h1>KHAFEEZ ULLAH</h1>
+<div class="role">Data Entry &amp; MS Excel Specialist | Teacher | English Conversation Partner</div>
+<p>Accurate, fast and professional freelancing services from Pakistan. BS Computer Science (7th Semester), DIT Certified, strong spoken English with 5 years of English practice, and real teaching experience.</p>
+<a class="btn" href="#contact">Hire Me</a>
+<a class="btn white" href="https://wa.me/923320551287">WhatsApp Me</a>
+</div></div></header>
+
+<div class="stats">
+<div class="stat"><b>1000/1100</b><span>Matric Marks — Grade A1</span></div>
+<div class="stat"><b>5 Years</b><span>English Practice</span></div>
+<div class="stat"><b>3 Platforms</b><span>Fiverr · Freelancer · Upwork</span></div>
+<div class="stat"><b>100%</b><span>Accuracy Focus</span></div>
+</div>
+
+<section id="services"><h2>My Services</h2><p class="sub">Professional services with accurate work, clean formatting and on-time delivery</p>
+<div class="grid">
+<div class="card"><img src="data-entry.jpg" alt="service"><h3>Data Entry</h3><p>Accurate data entry for businesses and individuals.</p><ul><li>Excel &amp; Google Sheets entry</li><li>Data cleaning &amp; formatting</li><li>Contact lists &amp; web research</li><li>Copy-paste &amp; database work</li><li><b>Hourly work also available</b></li><li>Fixed-price projects also available</li></ul><div class="price">Starting from $20 / Hourly Available</div><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20need%20Data%20Entry%20service">Order Now</a></div>
+
+<div class="card"><img src="pdf.jpg" alt="service"><h3>PDF Conversion</h3><p>Convert your documents with perfect formatting.</p><ul><li>PDF to Word</li><li>PDF to Excel</li><li>Scanned pages typing</li><li>Headings, paragraphs &amp; tables</li></ul><div class="price">Starting from $20</div><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20need%20PDF%20Conversion%20service">Order Now</a></div>
+
+<div class="card"><img src="typing.jpg" alt="service"><h3>Typing &amp; Documents</h3><p>Fast, accurate typing and professional documents.</p><ul><li>MS Word documents</li><li>PowerPoint presentations</li><li>Handwritten notes typing</li><li>Professional formatting</li></ul><div class="price">Starting from $5</div><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20need%20Typing%20service">Order Now</a></div>
+
+<div class="card"><img src="website.jpg" alt="service"><h3>Website Design</h3><p>Clean websites for small businesses.</p><ul><li>One-page business website</li><li>Portfolio website</li><li>Mobile-friendly design</li><li>WhatsApp contact button</li></ul><div class="price">Starting from $25</div><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20need%20a%20Website">Order Now</a></div>
+
+<div class="card"><img src="teaching.jpg" alt="service"><h3>Teaching</h3><p>Private teaching with special care for weak students.</p><ul><li>English, Urdu, Science, Islamiat</li><li>Up to Class 7</li><li>Reading from zero level</li><li>Beginner English classes</li></ul><div class="price">Contact for details</div><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20need%20Teaching%20service">Order Now</a></div>
+
+<div class="card"><img src="english.jpg" alt="service"><h3>English Conversation</h3><p>Online speaking practice to build fluency and confidence.</p><ul><li>5 years English practice</li><li>Real-life conversation topics</li><li>Pronunciation correction</li><li>Friendly, patient sessions</li></ul><div class="price">Paid Sessions</div><a class="order" href="#english">Book a Session</a></div>
+</div></section>
+
+<section id="english"><div class="highlight">
+<h2>🗣️ Online English Conversation Sessions</h2>
+<p>I have <b>5 years of English language practice</b> and strong spoken English. Book a paid online session to practice real conversation, improve fluency, confidence and pronunciation. Sessions are friendly and practical — perfect for students, job seekers and anyone who wants to speak English confidently.</p>
+<details style="text-align:left;max-width:780px;margin:22px auto"><summary>Click here: How English practice enrollment works</summary><ul><li>Choose a plan below: 30 minutes, 1 hour or monthly</li><li>Fill the Conversation Partner form with your name, WhatsApp, level, goal, payment method and preferred time</li><li>Your details come directly to my WhatsApp</li><li>I reply, confirm time and price</li><li>You complete payment before the session</li><li>We meet online and practice English conversation</li><li>After the session you receive corrections and feedback</li></ul></details><div class="plans">
+<div class="plan"><h3>Single Session</h3><div class="amount">30 Minutes</div><p>One conversation session<br>Topic of your choice<br>Corrections &amp; feedback</p><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20want%20a%2030%20minute%20English%20session">Book Now</a></div>
+<div class="plan"><h3>Standard Session</h3><div class="amount">1 Hour</div><p>Full conversation practice<br>Vocabulary building<br>Speaking confidence training</p><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20want%20a%201%20hour%20English%20session">Book Now</a></div>
+<div class="plan"><h3>Monthly Plan</h3><div class="amount">Regular</div><p>Regular weekly sessions<br>Personal improvement plan<br>Best value for learners</p><details><summary>How to enroll / start work</summary><ul><li>Click Order Now or fill the contact form below</li><li>Share your name, WhatsApp number and work details</li><li>I reply and confirm price, deadline and payment method</li><li>Complete payment through Fiverr, Freelancer, Upwork, Payoneer or Easypaisa/JazzCash</li><li>Work starts and you receive delivery on time</li></ul></details><a class="order" href="https://wa.me/923320551287?text=I%20want%20monthly%20English%20sessions">Book Now</a></div>
+</div></div></section>
+
+
+<section id="partner"><h2>🗣️ Become My English Conversation Partner</h2><p class="sub">Practice English speaking online with 5 years of English practice experience</p>
+<div class="grid">
+<div class="card"><div class="icon">🎯</div><h3>Who Can Join?</h3><ul><li>Students preparing for interviews</li><li>Job seekers &amp; freelancers</li><li>Anyone who wants fluency</li><li>Beginner to advanced level</li></ul></div>
+<div class="card"><div class="icon">💬</div><h3>What You Get</h3><ul><li>Real-life conversation practice</li><li>Pronunciation correction</li><li>New vocabulary every session</li><li>Confidence building</li></ul></div>
+<div class="card"><div class="icon">💳</div><h3>Payment</h3><p>Sessions are paid. Confirm your plan and time on WhatsApp, complete payment, and your session is booked.</p><div class="price">30 Min · 1 Hour · Monthly</div></div>
+</div>
+<div class="about" style="margin-top:24px">
+<h3 style="color:#1F3864;margin-bottom:12px">Requirements &amp; Payment - Please Read</h3>
+<p><b>What I need from you:</b> Your full name, WhatsApp number, country/city, English level, your goal, selected plan, payment method and preferred time. Fill the form below - all details will come directly to my WhatsApp.</p>
+<p style="margin-top:10px"><b>Payment methods:</b> Fiverr, Freelancer or Upwork (safest for international clients), Payoneer, or Easypaisa/JazzCash for Pakistan clients. Payment is confirmed before the session starts.</p>
+<p style="margin-top:10px"><b>How it works:</b> 1) Fill the form, 2) I reply on WhatsApp and confirm time and price, 3) You complete payment, 4) We meet online at the agreed time for English conversation, 5) You receive corrections and feedback.</p>
+<p style="margin-top:10px"><b>Rules:</b> Join on time. To reschedule, inform at least 2 hours before. Respectful conversation only.</p>
+</div>
+<form onsubmit="sendPartner(event)" style="margin-top:24px">
+<h3 style="color:#1F3864;text-align:center">🤝 Conversation Partner Form</h3>
+<label>Your Full Name *</label><input id="p_name" required placeholder="Your name">
+<label>Your WhatsApp Number *</label><input id="p_phone" required placeholder="+92 ...">
+<label>Your Country / City</label><input id="p_city" placeholder="City, Country">
+<label>Your English Level *</label>
+<select id="p_level"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+<label>Your Goal *</label>
+<select id="p_goal"><option>Speaking Fluency</option><option>Job Interview Preparation</option><option>Freelancing / Client Communication</option><option>Study Abroad</option><option>General Confidence</option></select>
+<label>Plan You Want *</label>
+<select id="p_plan"><option>Single Session — 30 Minutes</option><option>Standard Session — 1 Hour</option><option>Monthly Plan — Regular Sessions</option></select>
+<label>Payment Method *</label>
+<select id="p_payment"><option>Fiverr</option><option>Freelancer</option><option>Upwork</option><option>Payoneer</option><option>Easypaisa / JazzCash (Pakistan)</option></select>
+<label>Preferred Time</label><input id="p_time" placeholder="e.g. Evening 7 PM Pakistan time">
+<label>Your Message</label><textarea id="p_msg" rows="3" placeholder="Tell me about yourself and what you want to practice..."></textarea>
+<button type="submit">📲 Become My Partner — Send on WhatsApp</button>
+</form></section>
+
+<section><div class="highlight"><h2>Hourly &amp; Long-Term Work Available</h2><p>Want to hire me hourly or for long-term regular work? I offer <b>hourly data entry, Excel work, typing, PDF conversion and virtual assistance</b> for businesses and individuals. Fixed-price and hourly both options are available - contact me on WhatsApp to discuss your requirements, hours and rate.</p><a class="btn" href="https://wa.me/923320551287?text=I%20want%20to%20hire%20you%20hourly">Hire Me Hourly</a></div></section>
+<section id="process"><h2>How It Works</h2><p class="sub">Simple steps from first message to final delivery</p>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Contact Me</h3><p>Send a message on WhatsApp or fill the form below with your name and what you need.</p></div>
+<div class="step"><div class="num">2</div><h3>Share Details</h3><p>Share your files and full instructions. I confirm the price and delivery time before starting.</p></div>
+<div class="step"><div class="num">3</div><h3>Payment</h3><p>Pay safely through Fiverr, Freelancer, Upwork or agreed method. Work starts after confirmation.</p></div>
+<div class="step"><div class="num">4</div><h3>Delivery</h3><p>You receive accurate, checked work on time. Revisions are available until you are satisfied.</p></div>
+</div></section>
+
+<section id="about"><h2>About Me</h2><div class="about">
+<p>I am <b>Khafeez Ullah</b> from Miranshah, North Waziristan, Pakistan. I am a BS Computer Science student (7th Semester, CGPA 3.00) at Government Post Graduate College Miranshah, with a 1-year DIT diploma (788/1000, Grade A), FSc Pre-Medical (874/1100, Grade A), Matric Science (1000/1100, Grade A1) and an English Language Certificate (Grade A).</p>
+<p style="margin-top:12px">I work as a private teacher at Al Qalam Islamic Model School, Miranshah, and offer freelancing services on Fiverr, Freelancer and Upwork. I speak Pashto, Urdu and English. My promise is simple: understand your work fully, ask if anything is unclear, and deliver 100% accurate work on time.</p>
+</div></section>
+
+<section><h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I order a service?</h3><p>Click any "Order Now" button or fill the contact form below. Your message will open in WhatsApp — just press send.</p></div>
+<div class="faq"><h3>How do I pay?</h3><p>Payment is through Fiverr, Freelancer or Upwork for full safety, or another agreed method. Price and delivery time are confirmed before work starts.</p></div>
+<div class="faq"><h3>How do English sessions work?</h3><p>Book a session on WhatsApp, confirm time and payment, and we practice English conversation online at the agreed time.</p></div>
+<div class="faq"><h3>What information do you need from me?</h3><p>Your name, contact number, the service you need, your files/instructions and your deadline. That is all.</p></div>
+</section>
+
+<section id="contact"><h2>Contact Me</h2><p class="sub">Fill this form — it will send your details directly to my WhatsApp</p>
+<form onsubmit="sendWA(event)">
+<label>Your Name *</label><input id="name" required placeholder="Enter your full name">
+<label>Your Phone / WhatsApp Number *</label><input id="phone" required placeholder="+92 ...">
+<label>Your Email</label><input id="email" type="email" placeholder="you@example.com">
+<label>Service You Need *</label>
+<select id="service"><option>Data Entry</option><option>PDF Conversion</option><option>Typing &amp; Documents</option><option>Website Design</option><option>Teaching</option><option>English Conversation Session</option><option>Other</option></select>
+<label>Your Message / Work Details *</label><textarea id="msg" rows="4" required placeholder="Describe your work, deadline and any details..."></textarea>
+<button type="submit">📲 Send on WhatsApp</button>
+</form></section>
+
+<footer>
+<p><b>KHAFEEZ ULLAH</b> — Miranshah, North Waziristan, Pakistan</p>
+<p>WhatsApp: <a href="https://wa.me/923320551287">+92 332 0551287</a> | Email: <a href="mailto:khafeezullah581@gmail.com">khafeezullah581@gmail.com</a></p>
+<p><a href="https://www.fiverr.com/khafeez_ullah">Fiverr</a> · <a href="https://www.freelancer.com/u/khafeezu">Freelancer</a> · <a href="https://www.linkedin.com/in/khafeez-ullah-a73a57451/">LinkedIn</a></p>
+<p>© 2026 Khafeez Ullah. All rights reserved.</p>
+</footer>
+<a class="wa-float" href="https://wa.me/923320551287">💬</a>
+<script>
+function sendWA(e){e.preventDefault();
+var t="Hello Khafeez Ullah!%0A%0AName: "+encodeURIComponent(document.getElementById('name').value)
++"%0APhone: "+encodeURIComponent(document.getElementById('phone').value)
++"%0AEmail: "+encodeURIComponent(document.getElementById('email').value)
++"%0AService: "+encodeURIComponent(document.getElementById('service').value)
++"%0AMessage: "+encodeURIComponent(document.getElementById('msg').value);
+window.open("https://wa.me/923320551287?text="+t,"_blank");}
+
+function sendPartner(e){e.preventDefault();
+var t="Hello Khafeez Ullah! I want to become your English Conversation Partner.%0A%0AName: "+encodeURIComponent(document.getElementById('p_name').value)
++"%0AWhatsApp: "+encodeURIComponent(document.getElementById('p_phone').value)
++"%0ACity/Country: "+encodeURIComponent(document.getElementById('p_city').value)
++"%0AEnglish Level: "+encodeURIComponent(document.getElementById('p_level').value)
++"%0AGoal: "+encodeURIComponent(document.getElementById('p_goal').value)
++"%0APlan: "+encodeURIComponent(document.getElementById('p_plan').value)
++"%0APayment Method: "+encodeURIComponent(document.getElementById('p_payment').value)
++"%0APreferred Time: "+encodeURIComponent(document.getElementById('p_time').value)
++"%0AMessage: "+encodeURIComponent(document.getElementById('p_msg').value);
+window.open("https://wa.me/923320551287?text="+t,"_blank");}
+</script>
+</body></html>
