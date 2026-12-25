@@ -59,7 +59,7 @@ body.dark{background:#101827;color:#e6eef8}body.dark .card,body.dark .step,body.
 .typing{color:#FFD966;font-weight:700;min-height:26px}
 </style></head><body>
 <nav><div class="logo">KHAFEEZ ULLAH</div><div>
-<a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#english">English Sessions</a><a href="#partner">Conversation Partner</a><a href="#process">How It Works</a><a href="#about">About</a><a href="#contact">Contact</a><button class="navbtn" onclick="toggleDark()">🌙 Dark</button><button class="navbtn" onclick="toggleLang()">اردو</button>
+<a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#english">English Sessions</a><a href="#partner">Conversation Partner</a><a href="#process">How It Works</a><a href="#about">About</a><a href="#payment">Payment</a><a href="#contact">Contact</a><button class="navbtn" onclick="toggleDark()">🌙 Dark</button><button class="navbtn" onclick="toggleLang()">اردو</button>
 </div></nav>
 
 <header><div class="hero">
@@ -165,6 +165,25 @@ body.dark{background:#101827;color:#e6eef8}body.dark .card,body.dark .step,body.
 <div class="faq"><h3>What information do you need from me?</h3><p>Your name, contact number, the service you need, your files/instructions and your deadline. That is all.</p></div>
 </section>
 
+<section id="payment"><h2>💳 Payment &amp; Receipt</h2><p class="sub">Pay easily and get your receipt instantly on this website</p>
+<div class="grid">
+<div class="card"><div class="icon">📱</div><h3>Easypaisa</h3><p>Account Title: <b>Khafeez Ullah</b></p><div class="price">0332-0551287</div><button class="order" style="border:none;cursor:pointer" onclick="copyNum()">Copy Number</button></div>
+<div class="card"><div class="icon">📱</div><h3>JazzCash</h3><p>Account Title: <b>Khafeez Ullah</b></p><div class="price">0332-0551287</div><button class="order" style="border:none;cursor:pointer" onclick="copyNum()">Copy Number</button></div>
+<div class="card"><div class="icon">🌍</div><h3>Payoneer / International</h3><p>For international clients, pay safely through Fiverr, Freelancer, Upwork or Payoneer.</p><div class="price">khafeezullah581@gmail.com</div></div>
+<div class="card"><div class="icon">📞</div><h3>Contact Number</h3><p>Call or WhatsApp me anytime for orders and questions.</p><div class="price">+92 332 0551287</div><a class="order" href="tel:+923320551287">Call Now</a></div>
+</div>
+<form onsubmit="makeReceipt(event)" style="margin-top:24px">
+<h3 style="color:#1F3864;text-align:center">🧾 Get Your Receipt</h3>
+<p style="text-align:center;color:#666;margin-top:8px">After payment, fill this form to generate your receipt instantly.</p>
+<label>Your Full Name *</label><input id="r_name" required placeholder="Your name">
+<label>Service *</label><select id="r_service"><option>Data Entry</option><option>PDF Conversion</option><option>Typing &amp; Documents</option><option>Website Design</option><option>Teaching</option><option>English Conversation Session</option><option>Hourly Work</option><option>Other</option></select>
+<label>Amount Paid *</label><input id="r_amount" required placeholder="e.g. Rs. 2000 or $20">
+<label>Payment Method *</label><select id="r_method"><option>Easypaisa</option><option>JazzCash</option><option>Payoneer</option><option>Fiverr</option><option>Freelancer</option><option>Upwork</option></select>
+<label>Transaction ID</label><input id="r_tid" placeholder="Transaction ID from Easypaisa/JazzCash">
+<button type="submit">🧾 Generate Receipt</button>
+</form>
+<div id="receipt" style="display:none;background:#fff;border:2px dashed #BF8F00;border-radius:14px;padding:28px;margin-top:20px;line-height:1.9"></div>
+</section>
 <section id="contact"><h2>Contact Me</h2><p class="sub">Fill this form — it will send your details directly to my WhatsApp</p>
 <form onsubmit="sendWA(event)">
 <label>Your Name *</label><input id="name" required placeholder="Enter your full name">
@@ -215,5 +234,17 @@ var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInte
 document.querySelectorAll('section,.card,.step,.stat').forEach(function(el){el.classList.add('fade');obs.observe(el);});
 window.onscroll=function(){document.getElementById('topBtn').style.display=window.scrollY>500?'block':'none';};
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
+
+function copyNum(){navigator.clipboard.writeText('03320551287');alert('Number copy ho gaya: 03320551287');}
+function makeReceipt(e){e.preventDefault();
+var name=document.getElementById('r_name').value,service=document.getElementById('r_service').value,amount=document.getElementById('r_amount').value,method=document.getElementById('r_method').value,tid=document.getElementById('r_tid').value;
+var no='KU-'+Date.now().toString().slice(-8);var date=new Date().toLocaleString();
+var html='<h3 style="color:#1F3864;text-align:center">KHAFEEZ ULLAH - Freelancing Services</h3><p style="text-align:center">Payment Receipt</p><hr>'
++'<p><b>Receipt No:</b> '+no+'</p><p><b>Date:</b> '+date+'</p><p><b>Received From:</b> '+name+'</p><p><b>Service:</b> '+service+'</p>'
++'<p><b>Amount Paid:</b> '+amount+'</p><p><b>Payment Method:</b> '+method+'</p>'+(tid?'<p><b>Transaction ID:</b> '+tid+'</p>':'')
++'<p><b>Received By:</b> Khafeez Ullah (0332-0551287)</p><p style="text-align:center;color:#548235"><b>Thank you for your payment!</b></p>'
++'<div style="text-align:center;margin-top:14px"><button class="order" style="border:none;cursor:pointer" onclick="window.print()">Print / Save Receipt</button> '
++'<a class="order" target="_blank" href="https://wa.me/923320551287?text='+encodeURIComponent('Assalam-o-Alaikum Khafeez Ullah, I have paid for '+service+'. Amount: '+amount+' via '+method+(tid?'. Transaction ID: '+tid:'')+'. Receipt No: '+no+'. My name is '+name+'.')+'">Send Receipt to Khafeez</a></div>';
+var r=document.getElementById('receipt');r.innerHTML=html;r.style.display='block';r.scrollIntoView({behavior:'smooth'});}
 </script>
 </body></html>
