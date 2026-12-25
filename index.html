@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Khafeez Ullah — Freelancer | Data Entry, Excel, Teaching & English Conversation</title>
-<meta name="description" content="Khafeez Ullah — Data Entry, MS Excel, PDF Conversion, Typing, Website Design, Teaching and Online English Conversation sessions from Pakistan.">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1F3864"><meta name="description" content="Khafeez Ullah — Data Entry, MS Excel, PDF Conversion, Typing, Website Design, Teaching and Online English Conversation sessions from Pakistan.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 html{scroll-behavior:smooth}body{background:#f4f6fb;color:#222}
@@ -52,9 +52,14 @@ form button{background:#25D366;color:#fff;border:none;padding:15px 34px;border-r
 footer{background:#16294d;color:#dbe7f5;text-align:center;padding:34px 20px;line-height:1.9;margin-top:50px}
 footer a{color:#FFD966;text-decoration:none;font-weight:700}
 .wa-float{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;text-align:center;line-height:60px;font-size:28px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:20}
+body.dark{background:#101827;color:#e6eef8}body.dark .card,body.dark .step,body.dark .about,body.dark .faq,body.dark form,body.dark .stat,body.dark .plan{background:#1b2740;color:#e6eef8}body.dark h2,body.dark .card h3,body.dark .step h3,body.dark .faq h3,body.dark form label{color:#FFD966}body.dark .card p,body.dark .card ul,body.dark .step p,body.dark .faq p,body.dark .about,body.dark .sub{color:#c7d5ea}
+.fade{opacity:0;transform:translateY(24px);transition:all .7s ease}.fade.show{opacity:1;transform:none}
+#topBtn{position:fixed;left:18px;bottom:18px;background:#1F3864;color:#FFD966;border:none;width:52px;height:52px;border-radius:50%;font-size:22px;cursor:pointer;z-index:20;display:none}
+.navbtn{background:#BF8F00;color:#fff;border:none;padding:8px 14px;border-radius:18px;cursor:pointer;font-weight:700;margin-left:10px}
+.typing{color:#FFD966;font-weight:700;min-height:26px}
 </style></head><body>
 <nav><div class="logo">KHAFEEZ ULLAH</div><div>
-<a href="#services">Services</a><a href="#english">English Sessions</a><a href="#partner">Conversation Partner</a><a href="#process">How It Works</a><a href="#about">About</a><a href="#contact">Contact</a>
+<a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#english">English Sessions</a><a href="#partner">Conversation Partner</a><a href="#process">How It Works</a><a href="#about">About</a><a href="#contact">Contact</a><button class="navbtn" onclick="toggleDark()">🌙 Dark</button><button class="navbtn" onclick="toggleLang()">اردو</button>
 </div></nav>
 
 <header><div class="hero">
@@ -62,7 +67,7 @@ footer a{color:#FFD966;text-decoration:none;font-weight:700}
 <div class="hero-text">
 <h1>KHAFEEZ ULLAH</h1>
 <div class="role">Data Entry &amp; MS Excel Specialist | Teacher | English Conversation Partner</div>
-<p>Accurate, fast and professional freelancing services from Pakistan. BS Computer Science (7th Semester), DIT Certified, strong spoken English with 5 years of English practice, and real teaching experience.</p>
+<div class="typing" id="typing"></div><p>Accurate, fast and professional freelancing services from Pakistan. BS Computer Science (7th Semester), DIT Certified, strong spoken English with 5 years of English practice, and real teaching experience.</p>
 <a class="btn" href="#contact">Hire Me</a>
 <a class="btn white" href="https://wa.me/923320551287">WhatsApp Me</a>
 </div></div></header>
@@ -89,6 +94,15 @@ footer a{color:#FFD966;text-decoration:none;font-weight:700}
 <div class="card"><img src="english.jpg" alt="service"><h3>English Conversation</h3><p>Online speaking practice to build fluency and confidence.</p><ul><li>5 years English practice</li><li>Real-life conversation topics</li><li>Pronunciation correction</li><li>Friendly, patient sessions</li></ul><div class="price">Paid Sessions</div><a class="order" href="#english">Book a Session</a></div>
 </div></section>
 
+<section id="portfolio"><h2>My Portfolio</h2><p class="sub">Samples of work I can do for you</p>
+<div class="grid">
+<div class="card"><img src="data-entry.jpg" alt="portfolio"><h3>Customer Contacts Database</h3><p>Clean Excel database with names, phone numbers and emails, properly formatted and sorted.</p></div>
+<div class="card"><img src="pdf.jpg" alt="portfolio"><h3>PDF to Word Conversion</h3><p>Scanned documents converted to editable Word with headings, paragraphs and tables.</p></div>
+<div class="card"><img src="website.jpg" alt="portfolio"><h3>Business Website</h3><p>Professional one-page website for a travel agency with services and WhatsApp contact.</p></div>
+<div class="card"><img src="typing.jpg" alt="portfolio"><h3>Sales Data Analysis</h3><p>Excel report with totals, charts and monthly summary for a small business.</p></div>
+<div class="card"><img src="english.jpg" alt="portfolio"><h3>English Conversation</h3><p>Online speaking practice sessions for students and job seekers.</p></div>
+<div class="card"><img src="teaching.jpg" alt="portfolio"><h3>Teaching</h3><p>Private teaching up to Class 7 with special focus on weak students.</p></div>
+</div></section>
 <section id="english"><div class="highlight">
 <h2>🗣️ Online English Conversation Sessions</h2>
 <p>I have <b>5 years of English language practice</b> and strong spoken English. Book a paid online session to practice real conversation, improve fluency, confidence and pronunciation. Sessions are friendly and practical — perfect for students, job seekers and anyone who wants to speak English confidently.</p>
@@ -168,7 +182,7 @@ footer a{color:#FFD966;text-decoration:none;font-weight:700}
 <p><a href="https://www.fiverr.com/khafeez_ullah">Fiverr</a> · <a href="https://www.freelancer.com/u/khafeezu">Freelancer</a> · <a href="https://www.linkedin.com/in/khafeez-ullah-a73a57451/">LinkedIn</a></p>
 <p>© 2026 Khafeez Ullah. All rights reserved.</p>
 </footer>
-<a class="wa-float" href="https://wa.me/923320551287">💬</a>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button><a class="wa-float" href="https://wa.me/923320551287">💬</a>
 <script>
 function sendWA(e){e.preventDefault();
 var t="Hello Khafeez Ullah!%0A%0AName: "+encodeURIComponent(document.getElementById('name').value)
@@ -189,5 +203,17 @@ var t="Hello Khafeez Ullah! I want to become your English Conversation Partner.%
 +"%0APreferred Time: "+encodeURIComponent(document.getElementById('p_time').value)
 +"%0AMessage: "+encodeURIComponent(document.getElementById('p_msg').value);
 window.open("https://wa.me/923320551287?text="+t,"_blank");}
+
+function toggleDark(){document.body.classList.toggle('dark');}
+var urdu=false;
+function toggleLang(){urdu=!urdu;document.querySelectorAll('h2').forEach(function(h){if(!h.dataset.en)h.dataset.en=h.textContent;});alert(urdu?'Urdu version jald aa raha hai - abhi English version hai':'English version');}
+var words=['Data Entry Specialist','MS Excel Expert','PDF Conversion','Website Designer','English Conversation Partner','Teacher'];
+var wi=0,ci=0,del=false;
+function typeLoop(){var el=document.getElementById('typing');if(!el)return;var w=words[wi];el.textContent=w.substring(0,ci)+(del?'':'|');if(!del){ci++;if(ci>w.length){del=true;setTimeout(typeLoop,1400);return;}}else{ci--;if(ci==0){del=false;wi=(wi+1)%words.length;}}setTimeout(typeLoop,del?40:85);}
+typeLoop();
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('show');});},{threshold:0.12});
+document.querySelectorAll('section,.card,.step,.stat').forEach(function(el){el.classList.add('fade');obs.observe(el);});
+window.onscroll=function(){document.getElementById('topBtn').style.display=window.scrollY>500?'block':'none';};
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}
 </script>
 </body></html>
