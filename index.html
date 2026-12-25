@@ -332,6 +332,8 @@ document.querySelectorAll('.skillform').forEach(function(f){
 });
 function sendSkill(e){e.preventDefault();var f=e.target;var s=f.dataset.service;
 var text='Assalam-o-Alaikum Khafeez Ullah! New Order: '+s+'\nName: '+f.name.value+'\nWhatsApp: '+f.phone.value+'\nEmail: '+f.email.value+'\nDetail: '+f.detail1.value+'\nDetail 2: '+f.detail2.value+'\nPayment: '+f.payment.value+'\nAmount: '+f.amount.value+'\nMessage: '+f.msg.value;
-window.location.href='mailto:khafeezullah581@gmail.com?subject='+encodeURIComponent('New Order - '+s)+'&body='+encodeURIComponent(text);}
+var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Sending...';
+var fd=new FormData();fd.append('service',s);fd.append('name',f.name.value);fd.append('whatsapp',f.phone.value);fd.append('email',f.email.value);fd.append('detail',f.detail1.value);fd.append('detail2',f.detail2.value);fd.append('payment',f.payment.value);fd.append('amount',f.amount.value);fd.append('message',f.msg.value);fd.append('_subject','New Order - '+s);
+fetch('https://formspree.io/f/mvkrdzvp',{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){alert('Thank you! Your order has been sent to Khafeez Ullah. He will contact you soon.');f.reset();b.textContent='Submit Order';}else{alert('Sorry, something went wrong. Please try again or WhatsApp +92 332 0551287');b.disabled=false;b.textContent='Submit Order';}}).catch(function(){alert('Sorry, something went wrong. Please try again or WhatsApp +92 332 0551287');b.disabled=false;b.textContent='Submit Order';});}
 </script>
 </body></html>
